@@ -47,3 +47,4 @@ public class CreateAccountingJournalRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 312

@@ -215,3 +215,4 @@ public class CreateAtsCandidateResponse implements Response {
 
     }
 }
+// modified 372

@@ -60,3 +60,4 @@ public enum CreateAdsGroupQueryParamFields {
     }
 }
 
+// modified 346

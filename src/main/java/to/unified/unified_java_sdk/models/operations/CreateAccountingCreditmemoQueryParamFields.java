@@ -57,3 +57,4 @@ public enum CreateAccountingCreditmemoQueryParamFields {
     }
 }
 
+// modified 298

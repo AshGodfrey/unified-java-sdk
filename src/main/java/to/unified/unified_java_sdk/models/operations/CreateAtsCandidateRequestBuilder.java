@@ -47,3 +47,4 @@ public class CreateAtsCandidateRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 371

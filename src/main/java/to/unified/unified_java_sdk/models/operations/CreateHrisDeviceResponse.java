@@ -215,3 +215,4 @@ public class CreateHrisDeviceResponse implements Response {
 
     }
 }
+// modified 496

@@ -47,3 +47,4 @@ public class CreateAccountingCreditmemoRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 300

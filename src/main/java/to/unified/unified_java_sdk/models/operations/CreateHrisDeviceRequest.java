@@ -214,3 +214,4 @@ public class CreateHrisDeviceRequest {
 
     }
 }
+// modified 494

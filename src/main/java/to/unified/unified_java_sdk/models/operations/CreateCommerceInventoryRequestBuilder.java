@@ -47,3 +47,4 @@ public class CreateCommerceInventoryRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 415

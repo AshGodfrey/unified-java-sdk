@@ -47,3 +47,4 @@ public class CreateAccountingBillRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 288

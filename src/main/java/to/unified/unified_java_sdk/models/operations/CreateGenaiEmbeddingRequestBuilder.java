@@ -47,3 +47,4 @@ public class CreateGenaiEmbeddingRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 471

@@ -47,3 +47,4 @@ public class CreateAccountingTransactionRequestBuilder {
         return operation.handleResponse(operation.doRequest(this._buildRequest()));
     }
 }
+// modified 332

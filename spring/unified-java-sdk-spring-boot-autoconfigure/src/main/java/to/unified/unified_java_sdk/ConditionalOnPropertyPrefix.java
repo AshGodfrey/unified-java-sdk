@@ -38,4 +38,4 @@ public @interface ConditionalOnPropertyPrefix {
      * @return the property prefix
      */
     String prefix();
-}
+}// modified 0

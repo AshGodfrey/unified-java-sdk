@@ -214,3 +214,4 @@ public class CreateCommerceItemvariantRequest {
 
     }
 }
+// modified 422

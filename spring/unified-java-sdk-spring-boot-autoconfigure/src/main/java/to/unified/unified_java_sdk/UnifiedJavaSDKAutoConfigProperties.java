@@ -457,4 +457,4 @@ public class UnifiedJavaSDKAutoConfigProperties {
             this.jwt = jwt;
         }
     }
-}
+}// modified 3
